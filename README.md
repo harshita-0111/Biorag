@@ -20,14 +20,14 @@ graph TD
     
     Generate --> Output([Cited Answer / Refusal])
 
-    subgraph Vector Database
+    subgraph "Vector Database"
         Retrieve -.-> ChromaDB[(ChromaDB)]
     end
 
-    subgraph LLM (Groq / Compound)
-        Rewrite -.-> LLM
-        Grade -.-> LLM
-        Generate -.-> LLM
+    subgraph "LLM (Groq / Compound)"
+        Rewrite -.-> LLM_Node[LLM]
+        Grade -.-> LLM_Node
+        Generate -.-> LLM_Node
     end
 ```
 
