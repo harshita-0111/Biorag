@@ -63,3 +63,22 @@ def test_query_invalid_k():
 
     response_high = client.post("/query", json={"query": "diabetes", "k": 100})
     assert response_high.status_code == 422
+
+
+def test_answer_valid():
+    payload = {"query": "Are complex coronary lesions more frequent in patients with diabetes mellitus?"}
+    response = client.post("/answer", json=payload)
+    assert response.status_code == 200
+    data = response.json()
+    assert data["query"] == payload["query"]
+    assert "answer" in data
+    assert "citations" in data
+    assert isinstance(data["citations"], list)
+    assert "refused" in data
+    assert "n_chunks" in data
+
+
+def test_answer_empty_query():
+    response = client.post("/answer", json={})
+    assert response.status_code == 422
+

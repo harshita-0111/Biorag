@@ -15,10 +15,11 @@ if str(root_dir) not in sys.path:
 
 from config import EMBED_MODEL
 from search import get_handles, search
+from answer import generate_answer
 
 app = FastAPI(
     title="BioRAG API",
-    description="Retrieval API over PubMed abstracts",
+    description="Retrieval and Question-Answering API over PubMed abstracts",
     version="0.1.0",
 )
 
@@ -98,9 +99,9 @@ def _execute_query(query_text: str, k: int) -> QueryResponse:
                     pmid=str(meta.get("pmid", "")),
                     title=str(meta.get("title", "")),
                     journal=str(meta.get("journal", "")),
-                    year=int(meta.get("year", 0)),
+                    year=int(meta.get("year")) if (meta.get("year") and str(meta.get("year")).isdigit()) else 0,
                     url=str(meta.get("url", "")),
-                    chunk_index=int(meta.get("chunk_index", 0)),
+                    chunk_index=int(meta.get("chunk_index")) if (meta.get("chunk_index") and str(meta.get("chunk_index")).isdigit()) else 0,
                 )
             )
         return QueryResponse(query=query_text, k=k, results=results)
@@ -124,3 +125,39 @@ def query_get(
 ) -> QueryResponse:
     """GET endpoint to query the PubMed vector index via query parameters."""
     return _execute_query(q, k)
+
+
+class AnswerRequest(BaseModel):
+    query: str = Field(
+        ...,
+        min_length=1,
+        description="Question to be answered using the corpus",
+        json_schema_extra={"example": "does metformin reduce cardiovascular risk?"},
+    )
+
+
+class AnswerResponse(BaseModel):
+    query: str
+    answer: str
+    citations: List[str]
+    refused: bool
+    n_chunks: int
+
+
+@app.post("/answer", response_model=AnswerResponse, tags=["RAG"])
+def answer_post(payload: AnswerRequest) -> AnswerResponse:
+    """POST endpoint to query the agentic RAG pipeline and return a cited answer or refusal."""
+    try:
+        res = generate_answer(payload.query)
+        return AnswerResponse(
+            query=payload.query,
+            answer=res["answer"],
+            citations=res["citations"],
+            refused=res["refused"],
+            n_chunks=res["n_chunks"],
+        )
+    except Exception as e:
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail=f"RAG error: {str(e)}",
+        )

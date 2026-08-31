@@ -17,7 +17,14 @@ from config import (
     COLLECTION_NAME,
     EMBED_BATCH,
     EMBED_MODEL,
+    MERGED_ABSTRACTS_PATH,
 )
+
+# Phase 1 indexes ABSTRACTS_PATH alone. Once merge_corpus.py has run (Phase 3),
+# index from the merged file instead so PubMedQA's ground-truth abstracts are
+# searchable alongside the topic-search distractors. Re-run this script after
+# merging -- it fully rebuilds the collection each time, so it's safe to re-run.
+SOURCE_PATH = MERGED_ABSTRACTS_PATH if MERGED_ABSTRACTS_PATH.exists() else ABSTRACTS_PATH
 
 
 def chunk_text(text, size=CHUNK_SIZE, overlap=CHUNK_OVERLAP):
@@ -44,13 +51,13 @@ def chunk_text(text, size=CHUNK_SIZE, overlap=CHUNK_OVERLAP):
 
 
 def load_records():
-    with open(ABSTRACTS_PATH, encoding="utf-8") as f:
+    with open(SOURCE_PATH, encoding="utf-8") as f:
         return [json.loads(line) for line in f]
 
 
 def main():
     records = load_records()
-    print(f"Loaded {len(records)} abstracts.")
+    print(f"Loaded {len(records)} abstracts from {SOURCE_PATH.name}.")
 
     ids, docs, metas = [], [], []
     for rec in records:

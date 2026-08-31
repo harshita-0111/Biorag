@@ -41,3 +41,18 @@ EMBED_MODEL = "NeuML/pubmedbert-base-embeddings"
 EMBED_BATCH = 64
 
 COLLECTION_NAME = "pubmed_abstracts"
+
+# --- Phase 3: eval set ------------------------------------------------------
+PUBMEDQA_ABSTRACTS_PATH = DATA_DIR / "pubmedqa_abstracts.jsonl"
+EVAL_SET_PATH = DATA_DIR / "eval_set.jsonl"
+MERGED_ABSTRACTS_PATH = DATA_DIR / "merged_abstracts.jsonl"
+N_EVAL_QUESTIONS = 50
+TOP_K = 5  # how many chunks retrieval returns per query -- the "top 5" in hit rate
+
+# --- Phase 4: agent ----------------------------------------------------------
+# Free tier at https://console.groq.com/keys -- she already used Groq in her
+# LLM Regression Evaluation Pipeline project, so this is a continuation, not
+# a new dependency to explain in an interview.
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+AGENT_MODEL = "groq/compound-mini"
+MAX_REWRITES = 2

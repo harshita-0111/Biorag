@@ -2,6 +2,7 @@
 .venv/
 venv/
 ENV/
+.env
 
 # Python cache
 __pycache__/
@@ -17,3 +18,5 @@ htmlcov/
 # Local databases and large data files
 data/chroma/
 data/abstracts.jsonl
+data/merged_abstracts.jsonl
+data/pubmedqa_abstracts.jsonl

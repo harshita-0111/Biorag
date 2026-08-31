@@ -1,912 +1,605 @@
 {
-  "metrics": {
-    "total_questions": 50,
-    "hit_at_1": 0.98,
-    "hit_at_3": 0.98,
-    "hit_at_5": 0.98,
-    "hit_at_10": 0.98,
-    "mrr": 0.98
-  },
-  "details": [
+  "label": "baseline",
+  "n_questions": 50,
+  "hits": 50,
+  "hit_rate": 1.0,
+  "elapsed_sec": 10.4,
+  "results": [
     {
-      "id": "eval_1",
-      "question": "Do mitochondria play a role in remodelling lace plant leaves during programmed cell death?",
-      "target_pmid": "21645374",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "21645374",
-        "21645374",
-        "21645374",
-        "31252091",
-        "18222909"
-      ]
+      "question": "Are complex coronary lesions more frequent in patients with diabetes mellitus?",
+      "answer_pmid": "16971978",
+      "retrieved_pmids": [
+        "16971978",
+        "30961498",
+        "30409037",
+        "29407049",
+        "25550448"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_2",
-      "question": "Landolt C and snellen e acuity: differences in strabismus amblyopia?",
-      "target_pmid": "16418930",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "16418930",
-        "16418930",
-        "10966943",
-        "26686513",
-        "27757987"
-      ]
+      "question": "Are physicians aware of the side effects of angiotensin-converting enzyme inhibitors?",
+      "answer_pmid": "16100194",
+      "retrieved_pmids": [
+        "16100194",
+        "27050505",
+        "36341593",
+        "25592625",
+        "28990512"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_3",
-      "question": "Syncope during bathing in infants, a pediatric form of water-induced urticaria?",
-      "target_pmid": "9488747",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "9488747",
-        "9488747",
-        "23848044",
-        "20971618",
-        "23539689"
-      ]
-    },
-    {
-      "id": "eval_4",
-      "question": "Are the long-term results of the transanal pull-through equal to those of the transabdominal pull-through?",
-      "target_pmid": "17208539",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "17208539",
-        "17208539",
-        "18568239",
-        "24061619",
-        "24061619"
-      ]
-    },
-    {
-      "id": "eval_5",
-      "question": "Can tailored interventions increase mammography use among HMO women?",
-      "target_pmid": "10808977",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "10808977",
-        "10808977",
-        "22564465",
-        "25155638",
-        "22564465"
-      ]
-    },
-    {
-      "id": "eval_6",
-      "question": "Double balloon enteroscopy: is it efficacious and safe in a community setting?",
-      "target_pmid": "23831910",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "23831910",
-        "23831910",
-        "17593459",
-        "17593459",
-        "17593459"
-      ]
-    },
-    {
-      "id": "eval_7",
-      "question": "30-Day and 1-year mortality in emergency general surgery laparotomies: an area of concern and need for improvement?",
-      "target_pmid": "26037986",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "26037986",
-        "26037986",
-        "25982163",
-        "16968183",
-        "25982163"
-      ]
-    },
-    {
-      "id": "eval_8",
-      "question": "Is adjustment for reporting heterogeneity necessary in sleep disorders?",
-      "target_pmid": "26852225",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "26852225",
-        "26852225",
-        "26852225",
-        "29510179",
-        "29510179"
-      ]
-    },
-    {
-      "id": "eval_9",
-      "question": "Do mutations causing low HDL-C promote increased carotid intima-media thickness?",
-      "target_pmid": "17113061",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "17113061",
-        "25150098",
-        "25150098",
-        "24449622",
-        "16319544"
-      ]
-    },
-    {
-      "id": "eval_10",
-      "question": "A short stay or 23-hour ward in a general and academic children's hospital: are they effective?",
-      "target_pmid": "10966337",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "10966337",
-        "10966337",
-        "10966337",
-        "10966337",
-        "12070552"
-      ]
-    },
-    {
-      "id": "eval_11",
-      "question": "Did Chile's traffic law reform push police enforcement?",
-      "target_pmid": "25432938",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "25432938",
-        "25432938",
-        "19593710",
-        "24336869",
-        "19593710"
-      ]
-    },
-    {
-      "id": "eval_12",
-      "question": "Therapeutic anticoagulation in the trauma patient: is it safe?",
-      "target_pmid": "18847643",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "18847643",
-        "18847643",
-        "21164063",
-        "21164063",
-        "12805495"
-      ]
-    },
-    {
-      "id": "eval_13",
-      "question": "Differentiation of nonalcoholic from alcoholic steatohepatitis: are routine laboratory markers useful?",
-      "target_pmid": "18239988",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "18239988",
-        "18239988",
-        "30090738",
-        "33513920",
-        "33449917"
-      ]
-    },
-    {
-      "id": "eval_14",
-      "question": "Prompting Primary Care Providers about Increased Patient Risk As a Result of Family History: Does It Work?",
-      "target_pmid": "25957366",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "25957366",
-        "25957366",
-        "10575390",
-        "11458136",
-        "22867778"
-      ]
-    },
-    {
-      "id": "eval_15",
-      "question": "Do emergency ultrasound fellowship programs impact emergency medicine residents' ultrasound education?",
-      "target_pmid": "24866606",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "24866606",
-        "24866606",
-        "26134053",
-        "26134053",
-        "24973051"
-      ]
-    },
-    {
-      "id": "eval_16",
-      "question": "Patient-Controlled Therapy of Breathlessness in Palliative Care: A New Therapeutic Concept for Opioid Administration?",
-      "target_pmid": "26578404",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "26578404",
-        "26578404",
-        "26578404",
-        "21256734",
-        "21256734"
-      ]
-    },
-    {
-      "id": "eval_17",
-      "question": "Is there still a need for living-related liver transplantation in children?",
-      "target_pmid": "11729377",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "11729377",
-        "11729377",
-        "11729377",
-        "9603166",
-        "9603166"
-      ]
-    },
-    {
-      "id": "eval_18",
-      "question": "Do patterns of knowledge and attitudes exist among unvaccinated seniors?",
-      "target_pmid": "17096624",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "17096624",
-        "20549895",
-        "20549895",
-        "12238307",
-        "20549895"
-      ]
-    },
-    {
-      "id": "eval_19",
-      "question": "Is there a model to teach and practice retroperitoneoscopic nephrectomy?",
-      "target_pmid": "22694248",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "22694248",
-        "22694248",
-        "18708308",
-        "18708308",
-        "10759659"
-      ]
-    },
-    {
-      "id": "eval_20",
-      "question": "Cardiovascular risk in a rural adult West African population: is resting heart rate also relevant?",
-      "target_pmid": "22990761",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "22990761",
-        "22990761",
-        "22825590",
-        "32303113",
-        "22825590"
-      ]
-    },
-    {
-      "id": "eval_21",
-      "question": "Israeli hospital preparedness for terrorism-related multiple casualty incidents: can the surge capacity and injury severity distribution be better predicted?",
-      "target_pmid": "19394934",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "19394934",
-        "19394934",
-        "24336869",
-        "21845457",
-        "21845457"
-      ]
-    },
-    {
-      "id": "eval_22",
-      "question": "Acute respiratory distress syndrome in children with malignancy--can we predict outcome?",
-      "target_pmid": "11481599",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "11481599",
-        "11481599",
-        "11862129",
-        "11862129",
-        "17329379"
-      ]
-    },
-    {
-      "id": "eval_23",
-      "question": "Secondhand smoke risk in infants discharged from an NICU: potential for significant health disparities?",
-      "target_pmid": "21669959",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "21669959",
-        "21669959",
-        "25394614",
-        "16428354",
-        "24625433"
-      ]
-    },
-    {
-      "id": "eval_24",
-      "question": "Do nomograms designed to predict biochemical recurrence (BCR) do a better job of predicting more clinically relevant prostate cancer outcomes than BCR?",
-      "target_pmid": "23806388",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "23806388",
-        "23806388",
-        "23806388",
-        "15708048",
-        "15708048"
-      ]
-    },
-    {
-      "id": "eval_25",
-      "question": "Are reports of mechanical dysfunction in chronic oro-facial pain related to somatisation?",
-      "target_pmid": "17919952",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "17919952",
-        "17919952",
-        "21951591",
-        "15588538",
-        "21951591"
-      ]
-    },
-    {
-      "id": "eval_26",
       "question": "Amblyopia: is visual loss permanent?",
-      "target_pmid": "10966943",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "10966943",
+      "answer_pmid": "10966943",
+      "retrieved_pmids": [
         "10966943",
         "16418930",
-        "16418930",
-        "26686513"
-      ]
+        "26686513",
+        "27757987",
+        "11955750"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_27",
-      "question": "Implementation of epidural analgesia for labor: is the standard of effective analgesia reachable in all women?",
-      "target_pmid": "23690198",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "23690198",
-        "23690198",
-        "21194998",
-        "21194998",
-        "22521460"
-      ]
+      "question": "Parasacral sciatic nerve block: does the elicited motor response predict the success rate?",
+      "answer_pmid": "17578985",
+      "retrieved_pmids": [
+        "17578985",
+        "24614851",
+        "11567820",
+        "21256734",
+        "21951591"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_28",
-      "question": "Does HER2 immunoreactivity provide prognostic information in locally advanced urothelial carcinoma patients receiving adjuvant M-VEC chemotherapy?",
-      "target_pmid": "17940352",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "17940352",
-        "17940352",
-        "15483019",
-        "15483019",
-        "25859857"
-      ]
+      "question": "Does responsibility affect the public's valuation of health care interventions?",
+      "answer_pmid": "22867778",
+      "retrieved_pmids": [
+        "22867778",
+        "22233470",
+        "20605051",
+        "21592383",
+        "28143468"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_29",
-      "question": "Is halofantrine ototoxic?",
-      "target_pmid": "20537205",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "20537205",
-        "20537205",
-        "24142776",
-        "17483607",
-        "24142776"
-      ]
+      "question": "Is zero central line-associated bloodstream infection rate sustainable?",
+      "answer_pmid": "25986020",
+      "retrieved_pmids": [
+        "25986020",
+        "22365295",
+        "26418796",
+        "21080127",
+        "19852337"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_30",
-      "question": "Visceral adipose tissue area measurement at a single level: can it represent visceral adipose tissue volume?",
-      "target_pmid": "28707539",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "28707539",
-        "38613048",
-        "39748356",
-        "38002006",
-        "39748356"
-      ]
+      "question": "Are there mental health differences between francophone and non-francophone populations in manitoba?",
+      "answer_pmid": "25007420",
+      "retrieved_pmids": [
+        "25007420",
+        "21914194",
+        "16956164",
+        "24964725",
+        "15381614"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_31",
-      "question": "Necrotizing fasciitis: an indication for hyperbaric oxygenation therapy?",
-      "target_pmid": "7482275",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "7482275",
-        "7482275",
-        "27288618",
-        "23337545",
-        "19322056"
-      ]
+      "question": "Is perforation of the appendix a risk factor for tubal infertility and ectopic pregnancy?",
+      "answer_pmid": "10223070",
+      "retrieved_pmids": [
+        "10223070",
+        "24191126",
+        "23621776",
+        "11411430",
+        "24958650"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_32",
-      "question": "Is the Hawkins sign able to predict necrosis in fractures of the neck of the astragalus?",
-      "target_pmid": "24183388",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "24183388",
-        "24183388",
-        "27832831",
-        "41278431",
-        "24352924"
-      ]
+      "question": "Does case-mix based reimbursement stimulate the development of process-oriented care delivery?",
+      "answer_pmid": "20605051",
+      "retrieved_pmids": [
+        "20605051",
+        "24237112",
+        "28143468",
+        "11458136",
+        "17355582"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_33",
+      "question": "Cycloplegic autorefraction in young adults: is it mandatory?",
+      "answer_pmid": "26686513",
+      "retrieved_pmids": [
+        "26686513",
+        "10966943",
+        "22227642",
+        "11867487",
+        "18269157"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does normothermic normokalemic simultaneous antegrade/retrograde perfusion improve myocardial oxygenation and energy metabolism for hypertrophied hearts?",
+      "answer_pmid": "17462393",
+      "retrieved_pmids": [
+        "17462393",
+        "21900017",
+        "10577397",
+        "10757151",
+        "24270957"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Prognostic factors for cervical spondylotic amyotrophy: are signs of spinal cord involvement associated with the neurological prognosis?",
+      "answer_pmid": "24614851",
+      "retrieved_pmids": [
+        "24614851",
+        "20736887",
+        "24793469",
+        "19468282",
+        "19444061"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does exercise during pregnancy prevent postnatal depression?",
+      "answer_pmid": "21880023",
+      "retrieved_pmids": [
+        "21880023",
+        "26481811",
+        "9542484",
+        "18928979",
+        "15918864"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Risk stratification in emergency surgical patients: is the APACHE II score a reliable marker of physiological impairment?",
+      "answer_pmid": "11146778",
+      "retrieved_pmids": [
+        "11146778",
+        "26864326",
+        "27338535",
+        "11481599",
+        "12836106"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Detailed analysis of sputum and systemic inflammation in asthma phenotypes: are paucigranulocytic asthmatics really non-inflammatory?",
+      "answer_pmid": "27044366",
+      "retrieved_pmids": [
+        "27044366",
+        "11555508",
+        "26867834",
+        "19615731",
+        "17453263"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Is portable ultrasonography accurate in the evaluation of Schanz pin placement during extremity fracture fixation in austere environments?",
+      "answer_pmid": "24352924",
+      "retrieved_pmids": [
+        "24352924",
+        "20401819",
+        "12407608",
+        "12142826",
+        "15065192"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Can dobutamine stress echocardiography induce cardiac troponin elevation?",
+      "answer_pmid": "21198823",
+      "retrieved_pmids": [
+        "21198823",
+        "17276801",
+        "25594925",
+        "26104852",
+        "10456814"
+      ],
+      "hit": true
+    },
+    {
       "question": "Is a mandatory general surgery rotation necessary in the surgical clerkship?",
-      "target_pmid": "9645785",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
+      "answer_pmid": "9645785",
+      "retrieved_pmids": [
         "9645785",
         "10354335",
         "25940336",
-        "10354335",
-        "10354335"
-      ]
+        "19712912"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_34",
-      "question": "Is Acupuncture Efficacious for Treating Phonotraumatic Vocal Pathologies?",
-      "target_pmid": "26298839",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "26298839",
-        "26298839",
-        "26298839",
-        "20842006",
-        "20842006"
-      ]
+      "question": "Necrotizing fasciitis: an indication for hyperbaric oxygenation therapy?",
+      "answer_pmid": "7482275",
+      "retrieved_pmids": [
+        "7482275",
+        "27288618",
+        "19322056",
+        "24270957",
+        "17462393"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_35",
-      "question": "Is aneurysm repair justified for the patients aged 80 or older after aneurysmal subarachnoid hemorrhage?",
-      "target_pmid": "24153338",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "24153338",
-        "24153338",
-        "12805495",
-        "12805495",
-        "19351635"
-      ]
+      "question": "Can increases in the cigarette tax rate be linked to cigarette retail prices?",
+      "answer_pmid": "23076787",
+      "retrieved_pmids": [
+        "23076787",
+        "26370095",
+        "11334578",
+        "18307476",
+        "25432938"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_36",
-      "question": "Do general practice characteristics influence uptake of an information technology (IT) innovation in primary care?",
-      "target_pmid": "18534072",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "18534072",
-        "18534072",
-        "18534072",
-        "15502995",
-        "15502995"
-      ]
+      "question": "Diagnostic and therapeutic ureteroscopy: is dilatation of ureteral meatus always necessary?",
+      "answer_pmid": "19925761",
+      "retrieved_pmids": [
+        "19925761",
+        "17192736",
+        "25669733",
+        "20497880",
+        "23831910"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_37",
-      "question": "Prognosis of well differentiated small hepatocellular carcinoma--is well differentiated hepatocellular carcinoma clinically early cancer?",
-      "target_pmid": "8847047",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "8847047",
-        "8847047",
-        "23052500",
-        "15530261",
-        "37100229"
-      ]
+      "question": "Does rugby headgear prevent concussion?",
+      "answer_pmid": "11867487",
+      "retrieved_pmids": [
+        "11867487",
+        "24977765",
+        "24695920",
+        "25043083",
+        "20101129"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_38",
-      "question": "Do follow-up recommendations for abnormal Papanicolaou smears influence patient adherence?",
-      "target_pmid": "10575390",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "10575390",
-        "10575390",
-        "10575390",
-        "10808977",
-        "26859535"
-      ]
+      "question": "Living in an urban environment and non-communicable disease risk in Thailand: Does timing matter?",
+      "answer_pmid": "25747932",
+      "retrieved_pmids": [
+        "25747932",
+        "26044262",
+        "15369037",
+        "16428354",
+        "22513023"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_39",
-      "question": "Biomolecular identification of allergenic pollen: a new perspective for aerobiological monitoring?",
-      "target_pmid": "20084845",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "20084845",
-        "20084845",
-        "15539888",
-        "15539888",
-        "16266387"
-      ]
+      "question": "Laparoscopic-assisted ileocolic resections in patients with Crohn's disease: are abscesses, phlegmons, or recurrent disease contraindications?",
+      "answer_pmid": "9347843",
+      "retrieved_pmids": [
+        "9347843",
+        "21979183",
+        "22186742",
+        "24267613",
+        "27136599"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_40",
-      "question": "Does diabetes mellitus influence the efficacy of FDG-PET in the diagnosis of cervical cancer?",
-      "target_pmid": "15703931",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "15703931",
-        "15703931",
-        "15703931",
-        "35055345",
-        "20304513"
-      ]
+      "question": "Does HER2 immunoreactivity provide prognostic information in locally advanced urothelial carcinoma patients receiving adjuvant M-VEC chemotherapy?",
+      "answer_pmid": "17940352",
+      "retrieved_pmids": [
+        "17940352",
+        "15483019",
+        "25859857",
+        "27217036",
+        "9569972"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_41",
-      "question": "Biomechanical and wound healing characteristics of corneas after excimer laser keratorefractive surgery: is there a difference between advanced surface ablation and sub-Bowman's keratomileusis?",
-      "target_pmid": "18269157",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "18269157",
-        "18269157",
-        "18269157",
-        "26686513",
-        "27757987"
-      ]
+      "question": "Do inhaled steroids differ from cromones in terms of hospital admission rates for asthma in children?",
+      "answer_pmid": "15841770",
+      "retrieved_pmids": [
+        "15841770",
+        "11555508",
+        "20187289",
+        "24785562"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_42",
-      "question": "Does radiotherapy of the primary rectal cancer affect prognosis after pelvic exenteration for recurrent rectal cancer?",
-      "target_pmid": "25489696",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "25489696",
-        "25489696",
-        "25489696",
-        "12095973",
-        "12095973"
-      ]
+      "question": "Is vitamin D deficiency a feature of pediatric celiac disease?",
+      "answer_pmid": "22876568",
+      "retrieved_pmids": [
+        "22876568",
+        "31689953",
+        "39170232",
+        "33655734",
+        "31506836"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_43",
-      "question": "Can a practicing surgeon detect early lymphedema reliably?",
-      "target_pmid": "14599616",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "14599616",
-        "14599616",
-        "15631914",
-        "15631914",
-        "11034241"
-      ]
+      "question": "Do parents recall and understand children's weight status information after BMI screening?",
+      "answer_pmid": "25079920",
+      "retrieved_pmids": [
+        "25079920",
+        "18607272",
+        "25034219",
+        "8375607",
+        "18619710"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_44",
-      "question": "Colorectal cancer with synchronous liver metastases: does global management at the same centre improve results?",
-      "target_pmid": "22537902",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "22537902",
-        "22537902",
-        "28407529",
-        "28407529",
-        "21431987"
-      ]
+      "question": "Is the covering of the resection margin after distal pancreatectomy advantageous?",
+      "answer_pmid": "24073931",
+      "retrieved_pmids": [
+        "24073931",
+        "21904069",
+        "10473855",
+        "19854401"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_45",
-      "question": "Is motion perception deficit in schizophrenia a consequence of eye-tracking abnormality?",
-      "target_pmid": "19054501",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "19054501",
-        "19054501",
-        "10593212",
-        "22497340",
-        "10966943"
-      ]
+      "question": "Are patients with diabetes receiving the same message from dietitians and nurses?",
+      "answer_pmid": "15095519",
+      "retrieved_pmids": [
+        "15095519",
+        "15125825",
+        "24139705",
+        "9191526",
+        "12145243"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_46",
-      "question": "Transgastric endoscopic splenectomy: is it possible?",
-      "target_pmid": "16432652",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "16432652",
-        "16432652",
-        "20530150",
-        "20530150",
-        "10922093"
-      ]
+      "question": "Oral mucocele/ranula: Another human immunodeficiency virus-related salivary gland disease?",
+      "answer_pmid": "25446909",
+      "retrieved_pmids": [
+        "25446909",
+        "16909975",
+        "26399179",
+        "17274051",
+        "26163474"
+      ],
+      "hit": true
     },
     {
-      "id": "eval_47",
-      "question": "It's Fournier's gangrene still dangerous?",
-      "target_pmid": "19504993",
-      "rank": null,
-      "hit_at_1": false,
-      "hit_at_3": false,
-      "hit_at_5": false,
-      "hit_at_10": false,
-      "reciprocal_rank": 0.0,
-      "top_retrieved_pmids": [
-        "39061991",
-        "31176793",
+      "question": "Knee extensor strength, dynamic stability, and functional ambulation: are they related in Parkinson's disease?",
+      "answer_pmid": "20382292",
+      "retrieved_pmids": [
+        "20382292",
+        "19482903",
+        "23568387",
+        "39848431",
+        "12094116"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Cardiogenic shock complicating acute myocardial infarction in elderly patients: does admission to a tertiary center improve survival?",
+      "answer_pmid": "12040336",
+      "retrieved_pmids": [
+        "12040336",
+        "9920954",
+        "24671913",
+        "11146778",
+        "21845457"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Hearing loss: an unknown complication of pre-eclampsia?",
+      "answer_pmid": "25255719",
+      "retrieved_pmids": [
+        "25255719",
+        "12221908",
+        "28247485",
+        "22521460",
+        "18274917"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does spontaneous remission occur in polyarteritis nodosa?",
+      "answer_pmid": "28177278",
+      "retrieved_pmids": [
+        "28177278",
+        "29579625",
+        "20064872",
+        "18049437",
+        "15488260"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does use of hydrophilic guidewires significantly improve technical success rates of peripheral PTA?",
+      "answer_pmid": "16538201",
+      "retrieved_pmids": [
+        "16538201",
+        "16216859",
+        "20629769",
+        "27491658",
+        "26965932"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does anastomotic leakage affect functional outcome after rectal resection for cancer?",
+      "answer_pmid": "12607120",
+      "retrieved_pmids": [
+        "12607120",
+        "27136599",
+        "17032327",
+        "23810330",
+        "18403945"
+      ],
+      "hit": true
+    },
+    {
+      "question": "30-Day and 1-year mortality in emergency general surgery laparotomies: an area of concern and need for improvement?",
+      "answer_pmid": "26037986",
+      "retrieved_pmids": [
+        "26037986",
+        "16968183",
+        "25982163",
+        "10732884",
+        "11146778"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Is hypoalbuminemia an independent prognostic factor in patients with gastric cancer?",
+      "answer_pmid": "20602101",
+      "retrieved_pmids": [
+        "20602101",
+        "25604390",
+        "24298614",
+        "17489316",
+        "28127977"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Diabetes mellitus among Swedish art glass workers--an effect of arsenic exposure?",
+      "answer_pmid": "8738894",
+      "retrieved_pmids": [
+        "8738894",
+        "26453088",
+        "37094773",
+        "15939071",
+        "37426694"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Is there a relationship between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation?",
+      "answer_pmid": "21946341",
+      "retrieved_pmids": [
+        "21946341",
+        "25985014",
+        "27131771",
+        "17276182",
+        "18322741"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does growth hormone replacement therapy reduce mortality in adults with growth hormone deficiency?",
+      "answer_pmid": "21849531",
+      "retrieved_pmids": [
+        "21849531",
+        "32780951",
+        "27275336",
+        "32966863",
+        "31599132"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Can progression of valvar aortic stenosis be predicted accurately?",
+      "answer_pmid": "12963175",
+      "retrieved_pmids": [
+        "12963175",
+        "27491658",
+        "17306983",
+        "15222284",
+        "22440363"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Regional anesthesia as compared with general anesthesia for surgery in geriatric patients with hip fracture: does it decrease morbidity, mortality, and health care costs?",
+      "answer_pmid": "22758782",
+      "retrieved_pmids": [
+        "22758782",
+        "12442934",
+        "21276532",
+        "12070552",
+        "21194998"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does concomitant anterior/apical repair during midurethral sling improve the overactive bladder component of mixed incontinence?",
+      "answer_pmid": "24809662",
+      "retrieved_pmids": [
+        "24809662",
+        "9722752",
+        "12607120",
+        "20497880",
+        "12377809"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Does left atrial appendage (LAA) occlusion device alter the echocardiography and electrocardiogram parameters in patients with atrial fibrillation?",
+      "answer_pmid": "27131771",
+      "retrieved_pmids": [
+        "27131771",
+        "21946341",
+        "25985014",
+        "18322741",
+        "10456814"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Is primary angioplasty an acceptable alternative to thrombolysis?",
+      "answer_pmid": "20629769",
+      "retrieved_pmids": [
+        "20629769",
+        "16538201",
+        "26175531",
+        "16216859"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Clinician assessment for acute chest syndrome in febrile patients with sickle cell disease: is it accurate enough?",
+      "answer_pmid": "10381996",
+      "retrieved_pmids": [
+        "10381996",
+        "25280365",
+        "26209118",
+        "12836106",
+        "16296668"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Can you deliver accurate tidal volume by manual resuscitator?",
+      "answer_pmid": "18843057",
+      "retrieved_pmids": [
+        "18843057",
+        "27690714",
+        "28011794",
+        "22453060",
+        "22348433"
+      ],
+      "hit": true
+    },
+    {
+      "question": "Recovery Outcome Measures: Is There a Place for Culture, Attitudes, and Faith?",
+      "answer_pmid": "24964725",
+      "retrieved_pmids": [
+        "24964725",
+        "22233470",
         "18359123",
-        "37313244",
-        "30271382"
-      ]
-    },
-    {
-      "id": "eval_48",
-      "question": "Is it appropriate to implant kidneys from elderly donors in young recipients?",
-      "target_pmid": "20571467",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "20571467",
-        "20571467",
-        "9603166",
-        "23517744",
-        "11729377"
-      ]
-    },
-    {
-      "id": "eval_49",
-      "question": "Do provider service networks result in lower expenditures compared with HMOs or primary care case management in Florida's Medicaid program?",
-      "target_pmid": "24237112",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "24237112",
-        "24237112",
-        "11458136",
-        "11458136",
-        "24433626"
-      ]
-    },
-    {
-      "id": "eval_50",
-      "question": "Assessment of carotid artery stenosis before coronary artery bypass surgery. Is it always necessary?",
-      "target_pmid": "21402341",
-      "rank": 1,
-      "hit_at_1": true,
-      "hit_at_3": true,
-      "hit_at_5": true,
-      "hit_at_10": true,
-      "reciprocal_rank": 1.0,
-      "top_retrieved_pmids": [
-        "21402341",
-        "21402341",
-        "10732884",
-        "10732884",
-        "10732884"
-      ]
+        "22972546",
+        "26548832"
+      ],
+      "hit": true
     }
   ]
 }
