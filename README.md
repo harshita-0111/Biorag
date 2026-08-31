@@ -73,29 +73,30 @@ NCBI_EMAIL=your.email@example.com
 
 ## How to Run
 
-### Phase 1 & 3: Corpus Ingestion, Merging & Re-indexing
+### Phase 3: Build Eval Set, Merge & Index Corpus
 ```bash
-# 1. Download PubMedQA labeled dataset and construct evaluation set
+# 1. Download PubMedQA dataset and construct the evaluation set
 python src/build_eval_set.py
 
-# 2. Merge target abstracts with topic-search abstracts
+# 2. Merge target abstracts with the topic-search corpus
 python src/merge_corpus.py
 
-# 3. Chunk, embed, and index into ChromaDB
+# 3. Chunk, embed, and index the merged corpus into ChromaDB
 python src/index.py
+
+# 4. Measure the baseline naive retrieval hit rate
+python src/eval_retrieval.py
 ```
 
-### Phase 3 & 4: Run Retrieval Evaluation Benchmarks
+### Phase 4: Run Agentic Evaluation Benchmark
 ```bash
-# 1. Measure naive retrieval baseline hit rate
-python src/eval_retrieval.py
-
-# 2. Rerun the evaluation set through the agentic loop
+# Rerun the evaluation set through the agentic loop and measure improvement
 python src/eval_agent.py
 ```
 
-### Phase 5: Run Question-Answering CLI
+### Phase 5: Run Grounded Question-Answering CLI
 ```bash
+# Query the full agentic QA pipeline (returns cited answer or refusal)
 python src/answer.py "Are complex coronary lesions more frequent in patients with diabetes mellitus?"
 ```
 
